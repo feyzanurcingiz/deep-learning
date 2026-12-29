@@ -1,0 +1,86 @@
+{
+    "0_Baseline": {
+        "Accuracy": 0.9715,
+        "Precision": 0.9879,
+        "Recall": 0.6729,
+        "Specificity": 0.9992,
+        "F1": 0.8006,
+        "AUC": 0.9772,
+        "TN": 18286,
+        "FP": 14,
+        "FN": 556,
+        "TP": 1144
+    },
+    "1_DropFirst_False": {
+        "Accuracy": 0.9711,
+        "Precision": 0.9878,
+        "Recall": 0.6688,
+        "Specificity": 0.9992,
+        "F1": 0.7976,
+        "AUC": 0.977,
+        "TN": 18286,
+        "FP": 14,
+        "FN": 563,
+        "TP": 1137
+    },
+    "2_5Fold_CV": {
+        "Accuracy": 0.9707,
+        "Precision": 0.9908,
+        "Recall": 0.6621,
+        "Specificity": 0.9994,
+        "F1": 0.7937,
+        "AUC": 0.9762,
+        "TN": 91447,
+        "FP": 53,
+        "FN": 2872,
+        "TP": 5628
+    },
+    "3_No_Scaler": {
+        "Accuracy": 0.9364,
+        "Precision": 1.0,
+        "Recall": 0.2512,
+        "Specificity": 1.0,
+        "F1": 0.4015,
+        "AUC": 0.9645,
+        "TN": 18300,
+        "FP": 0,
+        "FN": 1273,
+        "TP": 427
+    },
+    "4a_Softmax_1Neuron": {
+        "Accuracy": 0.085,
+        "Precision": 0.085,
+        "Recall": 1.0,
+        "Specificity": 0.0,
+        "F1": 0.1567,
+        "AUC": 0.5,
+        "TN": 0,
+        "FP": 18300,
+        "FN": 0,
+        "TP": 1700
+    },
+    "4b_Softmax_2Neurons": {
+        "Accuracy": 0.9712,
+        "Precision": 0.9763,
+        "Recall": 0.6776,
+        "Specificity": 0.9985,
+        "F1": 0.8,
+        "AUC": 0.9771,
+        "TN": 18272,
+        "FP": 28,
+        "FN": 548,
+        "TP": 1152
+    },
+    "5_Loss_MSE": {
+        "Accuracy": 0.9712,
+        "Precision": 0.9913,
+        "Recall": 0.6676,
+        "Specificity": 0.9995,
+        "F1": 0.7979,
+        "AUC": 0.975,
+        "TN": 18290,
+        "FP": 10,
+        "FN": 565,
+        "TP": 1135
+    }
+}
